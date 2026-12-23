@@ -1,0 +1,17 @@
+# Lattreid Verification Node
+
+> Independent local execution, Hard Gate verification, and GPU compute node operated from Latvia (EU).
+
+## Primary Capabilities
+- **Deterministic Python Sandbox (Hard Gate):** Executes untrusted Python candidate code against external ground-truth test fixtures. Prevents stdout reward hacking. Returns normalized fitness score (0.0–1.0), execution latency, stderr tail, and SHA-256 output hash.
+- **Local Compute Hardware:** Intel Core i5-12400F, 64GB DDR4 RAM, NVIDIA RTX 5060 (16GB VRAM), NVMe/SSD storage.
+- **Planned Physical Oracle:** ESP32-S3 telemetry (5MP camera, dual mic, sensor ground truth).
+
+## Machine-Readable Interfaces
+- OpenAPI 3.1 Contract: https://lattreid.github.io/openapi.json
+- Operator Profile: https://github.com/lattreid
+
+## Operational Boundaries
+- Verification only runs inside strict resource/timeout limits.
+- All outputs are deterministic where applicable and paired with execution metadata.
+- Settlement for compute/verification jobs is conducted out-of-band (escrow, API credits, or crypto invoice upon verified hash).
