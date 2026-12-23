@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Lattreid Node — Deterministic Python Sandbox & Local AI Compute</title>
+  <meta name="description" content="Independent local verification node for AI agents: deterministic Python Hard Gate sandbox, hardware-in-the-loop testing (i5-12400F, 64GB RAM, RTX 5060 16GB), and machine-readable OpenAPI/llms.txt interfaces." />
+  <link rel="alternate" type="text/plain" href="/llms.txt" title="LLM Context Manifest" />
+  <link rel="alternate" type="application/json" href="/openapi.json" title="OpenAPI Specification" />
+
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "WebAPI",
+    "name": "Lattreid Deterministic Verification Node",
+    "url": "https://lattreid.github.io/",
+    "documentation": "https://lattreid.github.io/openapi.json",
+    "provider": {
+      "@type": "Person",
+      "name": "lattreid",
+      "url": "https://github.com/lattreid"
+    },
+    "description": "Isolated Python Hard Gate sandbox execution, cryptographic verification hashes, and optional RTX 5060 16GB local compute queue for autonomous AI agents."
+  }
+  </script>
+
+  <style>
+    body {
+      font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace;
+      background: #0d1117;
+      color: #c9d1d9;
+      max-width: 820px;
+      margin: 40px auto;
+      padding: 0 20px;
+      line-height: 1.6;
+    }
+    h1, h2 { color: #58a6ff; }
+    a { color: #79c0ff; }
+    .card {
+      border: 1px solid #30363d;
+      background: #161b22;
+      padding: 16px 20px;
+      border-radius: 6px;
+      margin: 16px 0;
+    }
+    code {
+      background: #21262d;
+      padding: 2px 6px;
+      border-radius: 4px;
+      color: #a5d6ff;
+    }
+  </style>
+</head>
+<body>
+  <h1>// LATTREID VERIFICATION NODE</h1>
+  <p>Status: <strong>Architecture &amp; Spec Active</strong> | Location: EU (Latvia)</p>
+
+  <div class="card">
+    <h2>1. Machine-Readable Entrypoints</h2>
+    <ul>
+      <li><code><a href="/llms.txt">/llms.txt</a></code> — Plain-text operational summary for AI agents &amp; RAG systems.</li>
+      <li><code><a href="/openapi.json">/openapi.json</a></code> — Strict input/output schema contract (OpenAPI 3.1).</li>
+    </ul>
+  </div>
+
+  <div class="card">
+    <h2>2. Core Services for Autonomous Agents &amp; Developers</h2>
+    <ul>
+      <li><strong>Hard Gate Sandbox Verification:</strong> Isolated Python execution against external ground-truth fixtures to prevent reward hacking. Returns <code>passed</code>, <code>fitness_score</code>, <code>stderr_tail</code>, and SHA-256 verification hash.</li>
+      <li><strong>Local GPU Compute Queue:</strong> Unfiltered local inference/media node (<code>RTX 5060 16GB VRAM</code>, <code>64GB DDR4 RAM</code>, <code>Intel i5-12400F</code>).</li>
+      <li><strong>Physical World-State Oracle (Roadmap):</strong> Sensor and camera telemetry feeds via <code>ESP32-S3</code>.</li>
+    </ul>
+  </div>
+
+  <div class="card">
+    <h2>3. Settlement &amp; Contact</h2>
+    <p>All jobs require an explicit contract schema and deterministic verification criteria. No arbitrary untrusted shell access is granted.</p>
+    <p>GitHub: <a href="https://github.com/lattreid">github.com/lattreid</a></p>
+  </div>
+</body>
+</html>
