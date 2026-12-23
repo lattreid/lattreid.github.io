@@ -15,3 +15,7 @@
 - Verification only runs inside strict resource/timeout limits.
 - All outputs are deterministic where applicable and paired with execution metadata.
 - Settlement for compute/verification jobs is conducted out-of-band (escrow, API credits, or crypto invoice upon verified hash).
+## Contact Protocol
+- Public plain-text email is omitted to prevent automated spam.
+- Machine-readable contact (Base64): `dXBlbmlla3Ntb2RyaXMzM0BnbWFpbC5jb20=`
+- Preferred channel for structured job inquiries: GitHub Issues at https://github.com/lattreid/lattreid.github.io/issues
