@@ -1,0 +1,58 @@
+{
+  "openapi": "3.1.0",
+  "info": {
+    "title": "Lattreid Hard Gate Verification API",
+    "version": "0.1.0",
+    "description": "Draft specification for deterministic Python sandbox verification and local RTX 5060 compute jobs."
+  },
+  "servers": [
+    {
+      "url": "https://api.lattreid.example",
+      "description": "Placeholder endpoint — node API not yet exposed publicly"
+    }
+  ],
+  "paths": {
+    "/v1/verify": {
+      "post": {
+        "summary": "Run candidate Python code against an external ground-truth fixture",
+        "requestBody": {
+          "required": true,
+          "content": {
+            "application/json": {
+              "schema": {
+                "type": "object",
+                "required": ["goal_id", "code", "fixture_id"],
+                "properties": {
+                  "goal_id": { "type": "string" },
+                  "code": { "type": "string", "description": "Python code candidate to verify" },
+                  "fixture_id": { "type": "string", "description": "Identifier of the external test fixture" },
+                  "timeout_sec": { "type": "integer", "default": 5, "maximum": 15 }
+                }
+              }
+            }
+          }
+        },
+        "responses": {
+          "200": {
+            "description": "Deterministic verification result",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "type": "object",
+                  "required": ["passed", "fitness_score", "output_hash"],
+                  "properties": {
+                    "passed": { "type": "boolean" },
+                    "fitness_score": { "type": "number", "minimum": 0.0, "maximum": 1.0 },
+                    "latency_ms": { "type": "number" },
+                    "stderr_tail": { "type": "string" },
+                    "output_hash": { "type": "string", "description": "SHA-256 verification hash" }
+                  }
+                }
+              }
+            }
+          }
+        }
+      }
+    }
+  }
+}
